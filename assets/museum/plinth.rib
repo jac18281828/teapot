@@ -1,7 +1,7 @@
 ## The display's cherry frame: a rail around the marble border and the plinth below it.
 AttributeBegin
 Color [1 1 1]
-Surface "paintedplastic" "Ka" [0] "Kd" [0.8] "Ks" [0.25] "roughness" [0.08]
+Surface "paintedplastic" "Ka" [0] "Kd" [0.8] "Ks" [1] "roughness" [0.005]
   "texturename" ["build/tex/wood_diff.tex"]
   "string normalname" ["build/tex/wood_nrm.tex"] "float normalgreendown" [1]
 Polygon "P" [-5.6 -0.6 -4.6 5.6 -0.6 -4.6 5.6 -0.6 4.6 -5.6 -0.6 4.6] "N" [0 1 0 0 1 0 0 1 0 0 1 0] "st" [-0.933333 -0.766667 0.933333 -0.766667 0.933333 0.766667 -0.933333 0.766667]

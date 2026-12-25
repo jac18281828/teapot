@@ -1,6 +1,6 @@
 ## Lookdev stand-in for the acrylic case: faint translucent plastic, which the ray tracer sees through and shadows through.
 AttributeBegin
-Surface "plastic" "Ks" [0.6] "roughness" [0.05]
+Surface "plastic" "Ks" [1] "roughness" [0.001]
 Opacity [0.12 0.12 0.12]
 Polygon "P" [-4.75 7.4 -3.75 4.75 7.4 -3.75 4.75 7.4 3.75 -4.75 7.4 3.75] "N" [0 1 0 0 1 0 0 1 0 0 1 0]
 Polygon "P" [-4.75 7.34 3.75 4.75 7.34 3.75 4.75 7.34 -3.75 -4.75 7.34 -3.75] "N" [0 -1 0 0 -1 0 0 -1 0 0 -1 0]
