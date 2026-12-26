@@ -1,6 +1,6 @@
 AttributeBegin
 Attribute "identifier" "name" ["handle"]
 Color [0.96 0.96 0.94]
-Surface "plastic" "Ka" [0.6] "Kd" [0.7] "Ks" [1] "roughness" [0.0005]
+Surface "plastic" "Ka" [0.6] "Kd" [1] "Ks" [1] "roughness" [0.015] "float eta" [3.4]
 ReadArchive "../geo/handle.rib"
 AttributeEnd

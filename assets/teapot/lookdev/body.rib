@@ -1,7 +1,7 @@
 AttributeBegin
 Attribute "identifier" "name" ["body"]
 Color [1 1 1]
-Surface "paintedplastic" "Ka" [0.6] "Kd" [0.7] "Ks" [1] "roughness" [0.0005]
+Surface "paintedplastic" "Ka" [0.6] "Kd" [1] "Ks" [1] "roughness" [0.015] "float eta" [3.4]
   "texturename" ["build/tex/tendrils.tex"]
 ReadArchive "../geo/body.rib"
 AttributeEnd
