@@ -14,6 +14,7 @@ Example commands:
 make shot=full                            # next renders/full/full_vNNN.png
 make shot=museum                          # the teapot in its museum case; builds build/tex first
 make all                                  # every shot
+make check                                # every shot at 16 samples, in about a minute
 RENDERER=gmanraytracer make shot=full     # gmanpathtracer by default
 GMAN=/path/to/gman make shot=full         # gman on PATH by default
 FORMAT=tiff make shot=full                # png by default; needs that driver in gman
@@ -36,7 +37,7 @@ avoids overwriting prior versions.
 | `lights/studio.rib` | The light rig |
 | `shots/<shot>/shot.rib` | Camera, format, samples and what the shot reads |
 | `docs/museum.png` | The museum shot, a 2048 x 1536 copy of the 4096 x 3072 render at 2048 samples, made with gman 1.9.1 |
-| `tools/` | `render.sh` |
+| `tools/` | `render.sh` renders a shot, `check.sh` renders every shot quickly |
 | `tests/` | `unittest` suites: `python3 -I -m unittest discover -s tests -v` |
 | `AGENTS.md` | The project's facts, workflow and completion gates |
 

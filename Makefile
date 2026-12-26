@@ -8,13 +8,16 @@ TEXS := $(patsubst %.tif,build/tex/%.tex,$(notdir $(TIFS))) build/tex/tendrils.t
 
 vpath %.tif $(sort $(dir $(TIFS)))
 
-.PHONY: render all tex
+.PHONY: render all check tex
 render: tex
 	@test -n "$(shot)" || { echo "usage: make shot=<$(SHOTS)>"; exit 1; }
 	GMAN=$(GMAN) tools/render.sh $(shot) $(RENDERER) $(FORMAT)
 
 all: tex
 	@for s in $(SHOTS); do GMAN=$(GMAN) tools/render.sh $$s $(RENDERER) $(FORMAT) || exit 1; done
+
+check: tex
+	GMAN=$(GMAN) tools/check.sh $(SHOTS)
 
 tex: $(TEXS)
 
