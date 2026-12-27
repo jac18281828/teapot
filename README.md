@@ -70,9 +70,9 @@ converted to TIFF.
 
 ## gman version
 
-The museum shot needs gman 1.8.0 or later: polygon area lights, the ray tracer's area-light
-sampling, translucent panes seen through glass, the glass `Kr`, `Kt` and `eta` parameters and a
-`Ks` that scales a clear coat.
+The museum shot needs gman 1.10.0 or later: polygon area lights, the ray tracer's area-light
+sampling, translucent panes seen through glass, the glass `Kr`, `Kt` and `eta` parameters, a `Ks`
+that scales a clear coat, and a disk lamp that shines along +z.
 
 - The path tracer skips `ambientlight`, so `lights/studio.rib`'s ambient light adds nothing there.
 - The import tessellates the patches into `PointsPolygons`; gman 1.3.1 builds nothing for `Patch`.
