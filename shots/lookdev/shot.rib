@@ -20,6 +20,7 @@ Rotate -90 1 0 0
 Rotate 180 0 1 0
 Disk 0 2.5 360
 AttributeEnd
+ReadArchive "../../assets/museum/room.rib"
 ReadArchive "../../assets/museum/plinth.rib"
 ReadArchive "../../assets/museum/border.rib"
 ReadArchive "case.rib"
