@@ -1,4 +1,5 @@
-## The teapot as the Computer History Museum shows it: in an acrylic case on a lit glass floor.
+##RenderMan RIB-Structure 1.1
+# The teapot as the Computer History Museum shows it: in an acrylic case on a lit glass floor.
 Format 1024 768 1
 PixelSamples 1 1
 Option "pathtracer" "integer samples" [256]

@@ -1,3 +1,4 @@
+##RenderMan RIB-Structure 1.1
 Format 1000 1000 1
 PixelSamples 2 2
 Option "pathtracer" "integer samples" [256]

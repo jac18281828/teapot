@@ -1,7 +1,8 @@
-## Look development for the museum shot under the ray tracer: a translucent stand-in for the case, whose
-## glass blocks the ray tracer's shadow rays,
-## point and distant lights in place of the area lights it ignores, and the lightbox faked as a
-## constant white plate with point lights at its surface. RENDERER=gmanraytracer make shot=lookdev
+##RenderMan RIB-Structure 1.1
+# Look development for the museum shot under the ray tracer: a translucent stand-in for the case, whose
+# glass blocks the ray tracer's shadow rays,
+# point and distant lights in place of the area lights it ignores, and the lightbox faked as a
+# constant white plate with point lights at its surface. RENDERER=gmanraytracer make shot=lookdev
 Format 1024 768 1
 PixelSamples 3 3
 Option "pathtracer" "integer samples" [256]
